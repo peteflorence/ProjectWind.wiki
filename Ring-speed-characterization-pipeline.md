@@ -2,6 +2,6 @@
 
 - Convert video to frames with avconv
 
-`avconv -i GoProRED.MP4 -b 64k 'videofolder/videoframe%d.jpg'`
+`avconv -i Trim001.m4v -b 64k 'videofolder/videoframe%d.bmp''`
 
 
